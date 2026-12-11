@@ -32,4 +32,33 @@
     x.p.splice(4, 0, [e[1], e[2]]);
     x.d[1][1] = x.d[1][1] + " " + e[3];
   });
+
+  // Data the ad SDK sends by itself (IP address, interactions, diagnostics, advertising ID and app set ID), added as a last item of "What we collect".
+  var TECH = {
+    en: "Technical data. The ad service also receives your IP address, which can show a general location, how you use the app, performance and crash data, and identifiers such as the advertising ID and the app set ID. Google uses them for advertising, analytics and fraud prevention.",
+    tr: "Teknik veriler. Reklam hizmeti ayrıca genel konumu gösterebilen IP adresini, uygulamayı nasıl kullandığını, performans ve çökme verilerini ve reklam kimliği ile uygulama seti kimliği gibi tanımlayıcıları alır. Google bunları reklam, analiz ve sahtecilik önleme için kullanır.",
+    de: "Technische Daten. Der Werbedienst erhält außerdem deine IP-Adresse, die einen groben Standort verraten kann, deine Nutzung der App, Leistungs- und Absturzdaten sowie Kennungen wie die Werbe-ID und die App-Set-ID. Google nutzt sie für Werbung, Analysen und Betrugsprävention.",
+    es: "Datos técnicos. El servicio de anuncios también recibe tu dirección IP, que puede indicar una ubicación aproximada, cómo usas la app, datos de rendimiento y de fallos, e identificadores como el identificador de publicidad y el ID de conjunto de apps. Google los usa para publicidad, analíticas y prevención del fraude.",
+    fr: "Données techniques. Le service publicitaire reçoit aussi ton adresse IP, qui peut indiquer une position approximative, la façon dont tu utilises l’appli, des données de performance et de plantage, ainsi que des identifiants comme l’identifiant publicitaire et l’identifiant d’ensemble d’applications. Google les utilise pour la publicité, l’analyse et la prévention de la fraude.",
+    it: "Dati tecnici. Il servizio pubblicitario riceve anche il tuo indirizzo IP, che può indicare una posizione approssimativa, il modo in cui usi l’app, dati su prestazioni e arresti anomali e identificatori come l’ID pubblicitario e l’ID del set di app. Google li usa per pubblicità, analisi e prevenzione delle frodi.",
+    nl: "Technische gegevens. De advertentiedienst ontvangt ook je IP-adres, dat een globale locatie kan tonen, hoe je de app gebruikt, prestatie- en crashgegevens en id’s zoals de advertentie-id en de app-set-id. Google gebruikt ze voor advertenties, analyses en fraudepreventie.",
+    pl: "Dane techniczne. Usługa reklamowa otrzymuje też twój adres IP, który może wskazywać przybliżoną lokalizację, informacje o tym, jak korzystasz z aplikacji, dane o wydajności i awariach oraz identyfikatory, takie jak identyfikator reklamowy i identyfikator zestawu aplikacji. Google używa ich do reklam, analiz i zapobiegania nadużyciom.",
+    "pt-BR": "Dados técnicos. O serviço de anúncios também recebe seu endereço IP, que pode indicar uma localização aproximada, como você usa o app, dados de desempenho e de falhas e identificadores como o ID de publicidade e o ID do conjunto de apps. O Google usa esses dados para publicidade, análises e prevenção de fraudes.",
+    "pt-PT": "Dados técnicos. O serviço de anúncios também recebe o teu endereço IP, que pode indicar uma localização aproximada, a forma como usas a app, dados de desempenho e de falhas e identificadores como o ID de publicidade e o ID do conjunto de apps. A Google usa-os para publicidade, análises e prevenção de fraude.",
+    ru: "Технические данные. Рекламный сервис также получает твой IP-адрес, по которому можно определить примерное местоположение, сведения о том, как ты пользуешься приложением, данные о производительности и сбоях, а также идентификаторы, например рекламный идентификатор и идентификатор набора приложений. Google использует их для рекламы, аналитики и защиты от мошенничества.",
+    ja: "技術データ。広告サービスは、おおよその場所がわかる IP アドレス、アプリの使い方、パフォーマンスとクラッシュのデータ、広告 ID やアプリセット ID などの識別子も受け取ります。Google はこれらを広告、分析、不正防止に使います。",
+    ko: "기술 데이터. 광고 서비스는 대략적인 위치를 알 수 있는 IP 주소, 앱 사용 방식, 성능 및 충돌 데이터, 광고 ID와 앱 세트 ID 같은 식별자도 받습니다. Google은 이를 광고, 분석, 사기 방지에 사용합니다.",
+    "zh-CN": "技术数据。广告服务还会收到可推断大致位置的 IP 地址、你使用应用的方式、性能和崩溃数据，以及广告 ID 和应用集 ID 等标识符。Google 将这些数据用于广告、分析和防欺诈。",
+    "zh-TW": "技術資料。廣告服務還會收到可推測大致位置的 IP 位址、你使用應用程式的方式、效能和當機資料，以及廣告 ID 和應用程式組合 ID 等識別碼。Google 會將這些資料用於廣告、分析和防範詐騙。",
+    az: "Texniki məlumatlar. Reklam xidməti həmçinin təxmini yeri göstərə bilən IP ünvanını, tətbiqdən necə istifadə etdiyini, performans və çökmə məlumatlarını, reklam identifikatoru və tətbiq dəsti identifikatoru kimi identifikatorları alır. Google bunlardan reklam, analitika və saxtakarlığın qarşısını almaq üçün istifadə edir.",
+    id: "Data teknis. Layanan iklan juga menerima alamat IP-mu yang dapat menunjukkan perkiraan lokasi, cara kamu memakai aplikasi, data kinerja dan error, serta pengenal seperti ID iklan dan ID set aplikasi. Google memakainya untuk iklan, analitik, dan pencegahan penipuan.",
+    vi: "Dữ liệu kỹ thuật. Dịch vụ quảng cáo cũng nhận địa chỉ IP của bạn, có thể cho biết vị trí chung, cách bạn dùng ứng dụng, dữ liệu hiệu suất và sự cố, cùng các mã nhận dạng như mã quảng cáo và mã bộ ứng dụng. Google dùng chúng cho quảng cáo, phân tích và phòng chống gian lận.",
+    hi: "तकनीकी डेटा। विज्ञापन सेवा तुम्हारा IP पता भी पाती है, जिससे मोटे तौर पर जगह पता चल सकती है, साथ ही तुम ऐप कैसे इस्तेमाल करते हो, परफ़ॉर्मेंस और क्रैश डेटा, और विज्ञापन आईडी व ऐप सेट आईडी जैसे पहचानकर्ता। Google इन्हें विज्ञापन, विश्लेषण और धोखाधड़ी रोकने के लिए इस्तेमाल करता है।",
+    ar: "البيانات التقنية. تتلقى خدمة الإعلانات أيضًا عنوان IP الخاص بك الذي قد يدل على موقع تقريبي، وطريقة استخدامك للتطبيق، وبيانات الأداء والأعطال، ومعرّفات مثل معرّف الإعلانات ومعرّف مجموعة التطبيقات. تستخدمها Google للإعلانات والتحليلات ومنع الاحتيال.",
+    fa: "داده‌های فنی. سرویس تبلیغات همچنین نشانی IP تو را که می‌تواند مکان تقریبی را نشان دهد، نحوه استفاده‌ات از برنامه، داده‌های عملکرد و خرابی، و شناسه‌هایی مانند شناسه تبلیغاتی و شناسه مجموعه برنامه را دریافت می‌کند. گوگل از آن‌ها برای تبلیغات، تحلیل و جلوگیری از تقلب استفاده می‌کند.",
+    my: "နည်းပညာဒေတာ။ ကြော်ငြာဝန်ဆောင်မှုသည် နေရာအကြမ်းဖျင်းကို ပြနိုင်သော IP လိပ်စာ၊ အက်ပ်ကို သင်သုံးပုံ၊ စွမ်းဆောင်ရည်နှင့် ပျက်ကျမှုဒေတာ၊ ကြော်ငြာ ID နှင့် အက်ပ်အစုံ ID ကဲ့သို့ သတ်မှတ်ချက်များကိုလည်း လက်ခံသည်။ Google က ၎င်းတို့ကို ကြော်ငြာ၊ ခွဲခြမ်းစိတ်ဖြာမှုနှင့် လိမ်လည်မှုကာကွယ်ရေးအတွက် သုံးသည်။"
+  };
+  Object.keys(TECH).forEach(function (code) {
+    window.NN_DATA[code].p[1][1].push(TECH[code]);
+  });
 })();
