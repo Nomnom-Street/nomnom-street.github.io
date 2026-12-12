@@ -7,7 +7,7 @@
 
   // Support address. While it is empty the contact link is hidden.
   var CONTACT_EMAIL = "help.seher.emir@gmail.com";
-  var UPDATED = "2026-12-11";
+  var UPDATED = "2026-12-12";
   var STORAGE_KEY = "nomnom_site_lang";
 
   var UI_KEYS = ["tag", "sub", "soon", "f1t", "f1d", "f2t", "f2d", "f3t", "f3d", "f4t", "f4d", "f5t", "f5d",
